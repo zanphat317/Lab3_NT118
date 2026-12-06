@@ -6,4 +6,6 @@
     </style>
 
     <style name="Theme.Lab_NT118" parent="Base.Theme.Lab_NT118" />
+
+    <style name="Theme.Lab_NT118.ActionBar" parent="Theme.Material3.DayNight" />
 </resources>

@@ -62,6 +62,11 @@
 
         <!-- Broadcast Receiver / Emergency Messaging Activities -->
         <activity
+            android:name=".broadcast.BroadcastMenuActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Lab_NT118.ActionBar" />
+
+        <activity
             android:name=".broadcast.Bai1Activity"
             android:exported="false" />
 
@@ -73,6 +78,37 @@
             android:name=".broadcast.Bai3Activity"
             android:launchMode="singleTop"
             android:exported="false" />
+
+        <!-- Lab 04 SQLite & Room Activities -->
+        <activity
+            android:name=".bai1.Bai1UserListActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Lab_NT118.ActionBar" />
+
+        <activity
+            android:name=".bai2.Bai2ContactActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Lab_NT118.ActionBar" />
+
+        <activity
+            android:name=".bai3.Bai3StudentCrudActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Lab_NT118.ActionBar" />
+
+        <activity
+            android:name=".phan2.Phan2PrebuiltDbActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Lab_NT118.ActionBar" />
+
+        <activity
+            android:name=".phan3.Phan3CardStudentActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Lab_NT118.ActionBar" />
+
+        <activity
+            android:name=".phan4.Phan4RoomActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Lab_NT118.ActionBar" />
 
         <!-- Đăng ký tĩnh PowerStateChangeReceiver trong AndroidManifest cho Bài 2 -->
         <receiver
