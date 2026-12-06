@@ -2,17 +2,80 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:gravity="center"
+    android:fitsSystemWindows="true"
     android:orientation="vertical"
-    android:padding="20dp">
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/et_phan4_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:hint="Nhập tên liên hệ"
+        android:inputType="textPersonName"
+        android:minHeight="48dp" />
+
+    <EditText
+        android:id="@+id/et_phan4_phone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:hint="Nhập số điện thoại"
+        android:inputType="phone"
+        android:minHeight="48dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_phan4_add"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#C2185B"
+            android:minHeight="48dp"
+            android:text="Thêm"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btn_phan4_delete_all"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#D32F2F"
+            android:minHeight="48dp"
+            android:text="Xóa tất cả"
+            android:textAllCaps="false" />
+    </LinearLayout>
 
     <TextView
-        android:id="@+id/tv_phan4_title"
-        android:layout_width="wrap_content"
+        android:id="@+id/tv_phan4_count"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:gravity="center"
-        android:text="Phần 4 - Room Database (Repository + LiveData)"
-        android:textSize="18sp"
+        android:layout_marginBottom="4dp"
+        android:text="Số lượng contact: 0"
+        android:textColor="#1565C0"
+        android:textSize="15sp"
         android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="Nhấn vào item để sửa • Nhấn giữ để xóa"
+        android:textColor="#616161"
+        android:textSize="13sp"
+        android:textStyle="italic" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_phan4_contacts"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
 
 </LinearLayout>

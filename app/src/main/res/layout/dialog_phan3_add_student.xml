@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <EditText
+            android:id="@+id/et_phan3_dialog_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:hint="Họ và tên sinh viên"
+            android:inputType="textPersonName"
+            android:minHeight="48dp" />
+
+        <EditText
+            android:id="@+id/et_phan3_dialog_mssv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:hint="MSSV"
+            android:inputType="text"
+            android:minHeight="48dp" />
+
+        <EditText
+            android:id="@+id/et_phan3_dialog_lop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:hint="Lớp"
+            android:inputType="text"
+            android:minHeight="48dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Chọn ảnh đại diện:"
+            android:textColor="#212121"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/iv_phan3_pick_default"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:layout_marginEnd="10dp"
+                    android:contentDescription="Avatar mặc định"
+                    android:padding="4dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ic_phan3_avatar_default" />
+
+                <ImageView
+                    android:id="@+id/iv_phan3_pick_iron"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:layout_marginEnd="10dp"
+                    android:contentDescription="Avatar Iron"
+                    android:padding="4dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/iron" />
+
+                <ImageView
+                    android:id="@+id/iv_phan3_pick_spider"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:layout_marginEnd="10dp"
+                    android:contentDescription="Avatar Spider"
+                    android:padding="4dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/spider" />
+
+                <ImageView
+                    android:id="@+id/iv_phan3_pick_thor"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:layout_marginEnd="10dp"
+                    android:contentDescription="Avatar Thor"
+                    android:padding="4dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/thor" />
+
+                <ImageView
+                    android:id="@+id/iv_phan3_pick_hulk"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:contentDescription="Avatar Hulk"
+                    android:padding="4dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/hulk" />
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+    </LinearLayout>
+
+</ScrollView>
